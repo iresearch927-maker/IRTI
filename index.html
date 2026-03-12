@@ -3,92 +3,79 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Research Collaboration Marketplace</title>
-
+<title>Research Collaboration Platform</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
-
 <style>
-
-body{
-margin:0;
-font-family:Poppins,sans-serif;
-background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
-color:white;
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color: white;
 }
-
-header{
-text-align:center;
-padding:40px 20px;
+header {
+    text-align: center;
+    padding: 40px 20px;
 }
-
-header h1{
-margin:0;
-font-size:36px;
+header h1 {
+    margin: 0;
+    font-size: 36px;
 }
-
-.domain{
-max-width:1200px;
-margin:auto;
-padding:30px;
+header p {
+    opacity: 0.8;
 }
-
-.domain h2{
-margin-bottom:20px;
-border-left:5px solid #00e676;
-padding-left:10px;
+.domain {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
 }
-
-.grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:20px;
+.domain h2 {
+    margin-bottom: 20px;
+    border-left: 5px solid #00e676;
+    padding-left: 10px;
 }
-
-.card{
-background:rgba(255,255,255,0.05);
-padding:20px;
-border-radius:15px;
-backdrop-filter:blur(10px);
-box-shadow:0 8px 25px rgba(0,0,0,.3);
-transition:.3s;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 20px;
 }
-
-.card:hover{
-transform:translateY(-6px);
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.3);
+    transition: .3s;
 }
-
-.title{
-font-size:18px;
-font-weight:600;
-margin-bottom:10px;
+.card:hover {
+    transform: translateY(-6px);
 }
-
-.meta{
-font-size:13px;
-opacity:.8;
-margin-bottom:5px;
+.title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
 }
-
-.btn{
-display:inline-block;
-margin-top:10px;
-padding:10px 18px;
-border-radius:8px;
-background:linear-gradient(45deg,#00c853,#64dd17);
-color:black;
-text-decoration:none;
-font-weight:600;
+.meta {
+    font-size: 13px;
+    opacity: .8;
+    margin-bottom: 5px;
 }
-
-footer{
-text-align:center;
-padding:30px;
-opacity:.7;
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: linear-gradient(45deg,#00c853,#64dd17);
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
 }
-
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: .7;
+}
 </style>
 </head>
-
 <body>
 
 <header>
@@ -96,72 +83,290 @@ opacity:.7;
 <p>Join international research papers and publish globally</p>
 </header>
 
+<script>
+function waLink() {
+    return "https://wa.me/8801701065474?text=" + encodeURIComponent("I want to join research project");
+}
+</script>
 
-<!-- DOMAIN 1 -->
-
+<!-- Example Domain Template -->
 <section class="domain">
-
 <h2>Machine Learning & Artificial Intelligence</h2>
-
 <div class="grid">
-
-<div class="card"><div class="title">AI Based Food Consumption Analysis</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/7</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Deep Learning for Image Classification</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 1/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Machine Learning in Financial Prediction</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Based Traffic Prediction System</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 2/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Deep Learning for Crop Disease Detection</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/7</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Chatbot using NLP</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 3/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Neural Networks for Stock Prediction</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 1/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Based Fraud Detection</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">ML Model for Weather Forecasting</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 2/7</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Based Recommendation System</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-
+<script>
+let mlPapers = [
+"AI Based Food Consumption Analysis",
+"Deep Learning for Image Classification",
+"Machine Learning in Financial Prediction",
+"AI Based Traffic Prediction System",
+"Deep Learning for Crop Disease Detection",
+"AI Chatbot using NLP",
+"Neural Networks for Stock Prediction",
+"AI Based Fraud Detection",
+"ML Model for Weather Forecasting",
+"AI Based Recommendation System"
+];
+mlPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
 </div>
 </section>
 
-
-<!-- DOMAIN 2 -->
-
 <section class="domain">
-
-<h2>Cyber Security & Blockchain</h2>
-
+<h2>Cybersecurity & Blockchain</h2>
 <div class="grid">
-
-<div class="card"><div class="title">Blockchain Based Secure Voting</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Driven Intrusion Detection</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 1/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Blockchain for Healthcare Security</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Cyber Threat Detection using ML</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 2/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Smart Contract Security Analysis</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Blockchain Based Supply Chain</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 3/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">IoT Security using AI</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 1/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Malware Detection using Deep Learning</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Secure Data Sharing with Blockchain</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Privacy Preserving Authentication</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 2/7</div><a class="btn" href="#">Join</a></div>
-
+<script>
+let csPapers = [
+"Blockchain Based Secure Voting",
+"AI Driven Intrusion Detection",
+"Blockchain for Healthcare Security",
+"Cyber Threat Detection using ML",
+"Smart Contract Security Analysis",
+"Blockchain Based Supply Chain",
+"IoT Security using AI",
+"Malware Detection using Deep Learning",
+"Secure Data Sharing with Blockchain",
+"Privacy Preserving Authentication"
+];
+csPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
 </div>
 </section>
 
-
-<!-- DOMAIN 3 -->
-
 <section class="domain">
-
 <h2>Healthcare & Medical AI</h2>
-
 <div class="grid">
+<script>
+let healthPapers = [
+"AI Based Heart Disease Prediction",
+"Deep Learning for Brain Tumor Detection",
+"AI Assisted Lung Cancer Detection",
+"Machine Learning for Diabetes Prediction",
+"AI Based Medical Image Segmentation",
+"AI Drug Discovery Models",
+"Deep Learning for Skin Disease Detection",
+"Medical Chatbot using NLP",
+"AI Based ECG Signal Analysis",
+"Predictive Analytics in Healthcare"
+];
+healthPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
 
-<div class="card"><div class="title">AI Based Heart Disease Prediction</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Deep Learning for Brain Tumor Detection</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 1/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Assisted Lung Cancer Detection</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Machine Learning for Diabetes Prediction</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 2/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Based Medical Image Segmentation</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 0/7</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Drug Discovery Models</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 3/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Deep Learning for Skin Disease Detection</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 1/5</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Medical Chatbot using NLP</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">AI Based ECG Signal Analysis</div><div class="meta">Index: Scopus</div><div class="meta">Slots: 2/7</div><a class="btn" href="#">Join</a></div>
-<div class="card"><div class="title">Predictive Analytics in Healthcare</div><div class="meta">Index: IEEE</div><div class="meta">Slots: 0/6</div><a class="btn" href="#">Join</a></div>
+<section class="domain">
+<h2>Computer Science & Software Engineering</h2>
+<div class="grid">
+<script>
+let csEngPapers = [
+"Cloud Computing Resource Optimization",
+"AI in Software Testing",
+"DevOps Automation Techniques",
+"Edge Computing Frameworks",
+"Microservices Architecture Research",
+"Quantum Computing Algorithms",
+"Compiler Optimization Techniques",
+"Software Reliability Prediction",
+"Software Metrics and Analytics",
+"Agile Project Management Analysis"
+];
+csEngPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
 
+<section class="domain">
+<h2>Physics & Mathematics</h2>
+<div class="grid">
+<script>
+let physicsPapers = [
+"Quantum Field Theory Applications",
+"String Theory Simulations",
+"Astrophysics Observational Models",
+"Computational Fluid Dynamics",
+"Statistical Mechanics in Complex Systems",
+"Topology in Modern Mathematics",
+"Numerical Methods for PDEs",
+"Algebraic Geometry Applications",
+"General Relativity Simulations",
+"Mathematical Modelling of Chaos"
+];
+physicsPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
+
+<section class="domain">
+<h2>Chemistry & Material Science</h2>
+<div class="grid">
+<script>
+let chemPapers = [
+"Nanomaterials Synthesis",
+"Organic Chemistry Reaction Modelling",
+"Electrochemical Energy Storage",
+"Polymers and Composites",
+"Material Properties under Stress",
+"Chemical Kinetics Simulation",
+"Green Chemistry Applications",
+"Bioorganic Chemistry Research",
+"Crystal Structure Analysis",
+"Photocatalysis in Water Treatment"
+];
+chemPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
+
+<section class="domain">
+<h2>Environmental & Earth Sciences</h2>
+<div class="grid">
+<script>
+let envPapers = [
+"Climate Change Modelling",
+"Renewable Energy Systems",
+"Pollution Monitoring with IoT",
+"Earthquake Risk Analysis",
+"Flood Prediction Models",
+"Sustainable Agriculture Techniques",
+"Hydrological Modelling",
+"Carbon Footprint Analysis",
+"Marine Ecosystem Studies",
+"Deforestation Impact Studies"
+];
+envPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
+
+<section class="domain">
+<h2>Economics & Finance</h2>
+<div class="grid">
+<script>
+let econPapers = [
+"Economic Impact of Inflation",
+"Predictive Models for Stock Markets",
+"Cryptocurrency Market Analysis",
+"Financial Risk Management using AI",
+"Behavioral Economics Studies",
+"Macro-economic Policy Modelling",
+"International Trade Analysis",
+"Banking Fraud Detection",
+"Investment Portfolio Optimization",
+"Economic Forecasting Models"
+];
+econPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
+
+<section class="domain">
+<h2>Social Sciences & Humanities</h2>
+<div class="grid">
+<script>
+let socialPapers = [
+"Social Media Analysis using AI",
+"Psychology Behaviour Models",
+"Education Technology Research",
+"Language Processing and Linguistics",
+"Political Science and Analytics",
+"Sociological Studies of Urbanization",
+"Digital Humanities Projects",
+"Cultural Studies Analysis",
+"History Data Modelling",
+"Philosophy and Ethics in AI"
+];
+socialPapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
+</div>
+</section>
+
+<section class="domain">
+<h2>Public Health & Life Sciences</h2>
+<div class="grid">
+<script>
+let lifePapers = [
+"Epidemiological Modelling",
+"AI in Disease Diagnosis",
+"Healthcare Data Analytics",
+"Medical Imaging Deep Learning",
+"Predictive Health Monitoring",
+"Bioinformatics Applications",
+"Nutrition Pattern Analysis",
+"Global Health Studies",
+"Pharmacology AI Modelling",
+"Genetic Data Analysis"
+];
+lifePapers.forEach(title=>{
+document.write(`<div class="card">
+<div class="title">${title}</div>
+<div class="meta">Index: Scopus / IEEE</div>
+<div class="meta">Slots: 0/7</div>
+<a class="btn" target="_blank" href="${waLink()}">Join</a>
+</div>`);
+});
+</script>
 </div>
 </section>
 
